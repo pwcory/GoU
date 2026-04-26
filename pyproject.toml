@@ -1,0 +1,19 @@
+[project]
+name = "bullrunner-tracker"
+version = "0.1.0"
+dependencies = [
+    "flet==0.84.0",
+    "flet-map==0.84.0",
+    "flet-geolocator==0.84.0",
+    "passiogo",
+    "requests"
+]
+
+[tool.flet]
+app-dir = "."
+main-module = "main"
+
+[tool.flet.android]
+permissions = ["location"]
+adaptive-icon-background = "#006747"
+splash-color = "#006747"
